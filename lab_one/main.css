@@ -1,0 +1,10 @@
+
+/*
+#expect -- selector
+property: value -- declaration
+display -- property
+grid -- value
+*/
+#expect{
+    display: grid;
+}
